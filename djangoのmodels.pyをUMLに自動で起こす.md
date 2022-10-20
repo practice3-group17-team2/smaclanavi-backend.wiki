@@ -1,6 +1,6 @@
 実行するコマンド
 ```
-manage.py graph_models administer_data -g -o test_visualized.png
+manage.py graph_models administer_data -g -o [任意のファイル名].png
 ```
 django-extensions で追加される`manage.py graph_models`を使用  
 
