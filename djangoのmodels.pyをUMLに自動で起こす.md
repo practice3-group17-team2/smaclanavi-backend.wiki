@@ -1,4 +1,3 @@
-# djangoのmodels.pyをUMLに自動で起こす
 実行するコマンド
 ```
 manage.py graph_models administer_data -g -o test_visualized.png
