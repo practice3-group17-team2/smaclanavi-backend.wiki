@@ -18,6 +18,15 @@ pip install django-extensions
 pip install pyparsing pydot
 pip install pylint
 ```
+
+django-extensionsのセットアップとしてsettings.pyに以下を追記
+```python
+INSTALLED_APPS = (
+    ...
+    'django_extensions',
+)
+```
+
 1. Graphvizが必要なので，[ここ](https://graphviz.gitlab.io/download/)からインストーラを落としてインストール
 2. Graphvizのbinフォルダ(「C:\Program Files\Graphviz\bin」)のPATHを通す
 3. 出力可能な形式をdot -Txxxで確認する。ここでエラーが起きると，Graphvizのインストールができてないか，パスが通っていない。
@@ -35,9 +44,10 @@ pyreverse -o png -p Pyreverse pylint/pyreverse/
 
 ### 参考
 <!-- link で変換可能 -->
+[django-extensions 公式docs-installation](https://django-extensions.readthedocs.io/en/latest/installation_instructions.html#configuration)
 [[python] クラス図を自動生成する](https://qiita.com/kenichi-hamaguchi/items/c0b947ed15725bfdfb5a)  
 
-[django-extensions 公式docs](https://django-extensions.readthedocs.io/en/latest/graph_models.html)  
+[django-extensions 公式docs-graph_models](https://django-extensions.readthedocs.io/en/latest/graph_models.html)  
 
 [windowsのパスを通す(環境変数の追加)](https://qiita.com/sta/items/63e1048025d1830d12fd)
 
